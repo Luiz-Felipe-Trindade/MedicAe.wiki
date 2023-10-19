@@ -75,4 +75,3 @@ O MedicAê oferece as seguintes funções:
 - Recebimento de alertas sonoros e pop-ups nos horários dos medicamentos
 - Registro da ingestão de medicamentos
 
-Isso representa uma revisão do seu documento com informações mais organizadas e estruturadas. Certifique-se de adicionar mais detalhes às definições e siglas à medida que o projeto avança e complete outras seções à medida que forem desenvolvidas.
