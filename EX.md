@@ -75,3 +75,111 @@ O MedicAê oferece as seguintes funções:
 - Recebimento de alertas sonoros e pop-ups nos horários dos medicamentos
 - Registro da ingestão de medicamentos
 
+
+
+## Características dos usuários
+Usuarios de todas as idades, desde adultos ou adolecentes que querem ter um controle maior sobre os medicamentos dos filhos ou irmãos até idosos e pessoas dependentes de cuidados medicos.
+
+*O UNICO CRITERIO DE USO SERIA O CONHECIMENTO MINIMO SOBRE CELULARES COMO SABER CLICAR EM UMA TELA
+*
+## Restrições
+A DEFINIR
+
+## Hipóteses de trabalho
+Sistema operacional Windows ou Linuz<br>
+Ferramentas utilizadas:<br>
+Visual estudio code <br>
+Compilador de banco de dados generico<br>
+Android Estudio<br>
+
+"Diferencial"<br>
+Linceça a programas de acesso remoto<br>
+ANYDESK<br>
+TEAM VIEWER<br>
+
+# Requisitos específicos
+
+## Interfaces externas
+### Visão geral
+Iterface intuitiva e direta para o usuario, tendo a principal
+tela do aviso o mais simples e compacta possivel<br>
+
+As entradas serão resumidas pelos dados de do usuario sobre a ingestão ou não do medicamento<br>
+
+As saidas serão relatorio e planilhas contendo os horarios e dados informados pelo usuario;<br>
+### Requisitos para interfaces gráficas de usuário
+Mockups e wireframes.
+Sugere-se, no caso de interfaces gráficas, a inclusão dos seguintes elementos:
+a. Um esboço do layout gráfico sugerido para a interface.
+b. Uma descrição dos relacionamentos com outras interfaces.
+c. Um diagrama de estados/atividades, caso necessário para melhor entender-se o
+comportamento requerido da interface.
+d. Uma lista dos campos de dados da interface.
+e. Uma lista dos comandos da interface.
+f. BPM.
+
+## Requisitos funcionais
+### Diagramas de casos de uso
+Modelo UML de Casos de Uso.
+Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir
+ainda um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
+
+### Fluxos dos casos de uso
+Casos de Uso Expandidos e Diagramas de Atividades.
+a. Pré-condições para a realização do caso de uso.
+b. Fluxo principal do caso de uso (sucesso), descrito na forma de uma sequência de
+passos.
+c. Fluxos alternativos do caso de uso.
+d. Descrições mais formais, como diagramas de estado ou de atividade, se a
+complexidade do caso de uso exigir.
+e. Observações.
+
+## Requisitos não-funcionais
+### Requisitos de desempenho
+Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios.
+Requisitos de desempenho devem ser especificados de forma quantitativa e mensurável.
+
+### Requisitos de dados persistentes
+Sistemas de gerenciamento de banco de dados e modelo de persistência.
+Descrevem-se aqui estruturas lógicas de dados persistentes, que mantém seu valor após a
+execução do programa e que sejam usadas pelo produto. Cada estrutura de dados pode ser,
+por exemplo, um arquivo convencional ou uma tabela em um banco de dados.
+Obs.: Incluir aqui o modelo de banco de dados.
+
+### Restrições ao desenho
+Restrições de projeto impostas por padrões externos, com influência da legislação, tipo
+legislação fiscal municipal, estadual e federal.
+
+### Atributos de Qualidade
+Indica os atributos de qualidade, seguindo as características e sub características
+recomendadas pela norma [ISO-9126](https://drive.google.com/open?id=14-
+OfxrvT5pD4sblFt234r8NPBNwt2HmG) ou mais atual.
+
+## Objetos/Classes
+### Modelo Conceitual
+Ou Classes de Análise, ou Modelo de Domínio. São sinônimos para: Classes, Associações,
+nomes das associações, Multiplicidades e Atributos, mas sem métodos.
+
+### DSS – Diagramas de Sequência do Sistema
+Eventos e Operações de Casos de Uso, denotando as mensagens entre os objetos do domínio
+para atender ao Caso de Uso).
+
+### Contratos (das Operações do DSS)
+
+### Classes de Implementação
+
+Ou comumente denominado genericamente de Diagrama de Classes, com: Classes,
+Associações, nomes das associações, Multiplicidades, Atributos e com Métodos. Atribuição de
+responsabilidades com GRASP (General Responsibility Assignment Software Patterns) que são
+um conjunto de princípios e diretrizes para atribuição de responsabilidades em projetos de
+software orientados a objetos.
+
+# Análise de UCP
+As tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points -
+UCP.
+
+# Referências
+
+IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.
+IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes
+— Requirements engineering.
