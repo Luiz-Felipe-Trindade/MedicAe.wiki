@@ -1,28 +1,47 @@
-TEXTO PARA INSERIR NA NOVA PÁGINA
+# <p align="center">UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ</p>
+# 
+<p align="center"> ESCOLA POLITÉCNICA</p> <br> <p align ="center"> Título: "MedicAê"
 
-# Título do projeto de Software:
-Roteiro para especificação de requisitos.
 
-# Nome dos desenvolvedores:
-Radamés Pereira
-Monica Tissiani De Toni Pereira
+<br>
+<br>
 
-# Introdução:
-## Resumo do Projeto - Descrição textual:
-INSERIR NESTE PONTO A DESCRIÇÃO TEXTUAL QUE FOI FEITA NA AULA DO DIA 05/10/2023.
-O objetivo deste roteiro é descrever as etapas necessárias para elicitação de requisitos (EL), em
-um projeto de desenvolvimento de software. Ao final da disciplina, a equipe pode avaliar a
-viabilidade de projeto de software.
 
-## Plataforma de desenvolvimento
-Hardware e software necessários para o desenvolvimento do projeto.
-Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto de
-software.
 
-## Plataforma de operação
-É o equipamento do cliente/usuário do sistema.
-Descreve-se aqui uma primeira visão das tecnologias para operacionalização do sistema, no
-contexto e ambiente do cliente.
+-> EQUIPE <br>
+-> DESENVOLVEDOR = VITOR MATHEUS SQUINA<br>
+-> DESENVOLVEDOR = COLEQUE SEU NOME AQUI <br>
+-> DESENVOLVEDOR = COLEQUE SEU NOME AQUI<br>
+-> DESENVOLVEDOR = COLEQUE SEU NOME AQUI<br>
+## 
+XAXIM 10/10/2023
+
+# 1.INTRODUÇÃO
+## 1.1 Resumo do Projeto - Descrição textual
+
+Resumo do Projeto - Descrição textual;
+O usuário faz o download do aplicativo no seu dispositivo. O usuário cria uma conta no aplicativo. O usuário retorna a tela de login e efetua o login. O usuário concorda com nosso termos de uso. Se o usuário for utilizar o aplicativo para controle do seu próprio tratamento, ele realizará o cadastro dos medicamentos, horários e notificações. Caso o usuário seja responsável pelo gerenciamento do tratamento de outra pessoa, o mesmo realizará o cadastramento do perfil do dependente, e somente após, o usuário irá cadastrar o tratamento do mesmo, no tratamento o usuário cadastrará o tipo do medicamento, o tempo de espera entre cada dose, a quantia da dose, a duração do tratamento e o horário de uso da primeira dose. Logo após, o usuário irá cadastrar as configurações das notificações para cada medicamento, sendo estas, toques personalizados ou predefinidos, cores correspondentes a cada medicamento, formatos de notificações(área de notificações/pop-up) e o tempo para a resposta do usuário. Após finalizar todo o cadastramento o usuário fecha o aplicativo e aguarda o toque dos alarmes para a ingestão dos medicamentos. Quando o alarme tocar, o usuário terá duas opções de resposta, "SIM" ou "NÃO", que correspondem a ingestão do medicamento. Caso ingerido o usuário clica em "SIM", senão, o usuário clica em "NÃO". Caso o usuário tome o medicamento antes do alarme disparar, o mesmo terá a opção de desativar o toque do alarme previamente. E assim o ciclo continua até o final do tratamento do usuário.
+## 
+## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
+Computadores moldados com as seguintes especificações:<br>
+processador i5 10gen <br>
+8 gb memoria ram <br>
+240 gb de armazenamento<br>
+
+Ferramentas utilizadas <br>
+Visual Studio Code (Para front e back end)<br>
+Android Studio (Para desenvolvimento mobile)<br>
+
+Mysql (Para gerenciamento do banco de dados)
+
+## 
+## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
+Dispositivo mobile Android ou IOS<br>
+Requisitos do dispositivo<br>
+2 gb de memoria Ram<br>
+8gb de memoria Rom<br>
+
+## 
 
 ## Definições e siglas
 Quaisquer siglas utilizadas no domínio do usuário e do vocabulário do usuário. Descreve-se
