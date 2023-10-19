@@ -39,7 +39,7 @@ Mysql (Para gerenciamento do banco de dados)
 Dispositivo mobile Android ou IOS<br>
 Requisitos do dispositivo<br>
 2 gb de memoria Ram<br>
-8gb de memoria Rom<br
+8gb de memoria Rom<br>
 
 ## 
 
