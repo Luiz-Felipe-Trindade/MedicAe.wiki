@@ -17,30 +17,30 @@
 XAXIM 10/10/2023
 
 # 1.INTRODUÇÃO
+## 1.1 Resumo do Projeto - Descrição textual
 
-##  1.1 Resumo do Projeto (Descrição textual)
-O "SISTEMA DE GERENCIA DE ESTABELECIMENTOS- SGDE" se refere ao controle do processo de compra e venda, emissão de notas fiscais gerenciamento de estoque controle fiscal de clientes de funcionários de valores de saída e de entrada, gerenciamento de ponto de venda (PDV) estatísticas e relatórios gerais
-
-objetivo desse sistema é facilitar o processo de gerenciamento e administração de estabelecimentos.
+Resumo do Projeto - Descrição textual;
+O usuário faz o download do aplicativo no seu dispositivo. O usuário cria uma conta no aplicativo. O usuário retorna a tela de login e efetua o login. O usuário concorda com nosso termos de uso. Se o usuário for utilizar o aplicativo para controle do seu próprio tratamento, ele realizará o cadastro dos medicamentos, horários e notificações. Caso o usuário seja responsável pelo gerenciamento do tratamento de outra pessoa, o mesmo realizará o cadastramento do perfil do dependente, e somente após, o usuário irá cadastrar o tratamento do mesmo, no tratamento o usuário cadastrará o tipo do medicamento, o tempo de espera entre cada dose, a quantia da dose, a duração do tratamento e o horário de uso da primeira dose. Logo após, o usuário irá cadastrar as configurações das notificações para cada medicamento, sendo estas, toques personalizados ou predefinidos, cores correspondentes a cada medicamento, formatos de notificações(área de notificações/pop-up) e o tempo para a resposta do usuário. Após finalizar todo o cadastramento o usuário fecha o aplicativo e aguarda o toque dos alarmes para a ingestão dos medicamentos. Quando o alarme tocar, o usuário terá duas opções de resposta, "SIM" ou "NÃO", que correspondem a ingestão do medicamento. Caso ingerido o usuário clica em "SIM", senão, o usuário clica em "NÃO". Caso o usuário tome o medicamento antes do alarme disparar, o mesmo terá a opção de desativar o toque do alarme previamente. E assim o ciclo continua até o final do tratamento do usuário.
 ## 
 ## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
-Uma combinação de DELPHI, FIREBIRDY e JAVASCRIPT(WEB) para desenvolver um sistema viável e de rápido processamento. Hardware necessário: Um computador que poderá ser usado como servidor terminal e ponto de venda ao mesmo tempo, dependendo das demandas e necessidades do usuário, o Hardware ideal varia conforme as necessidades do usuário, mais num gerar um microcomputador equipado com 8gb de memoria ram, sdd de 256 GB e um processador i3 10gen seria o ideal para atingir a grande maioria dos usuarios;
+Computadores moldados com as seguintes especificações:<br>
+processador i5 10gen <br>
+8 gb memoria ram <br>
+240 gb de armazenamento<br>
 
-*DELPHI*
+Ferramentas utilizadas <br>
+Visual Studio Code (Para front e back end)<br>
+Android Studio (Para desenvolvimento mobile)<br>
 
-IDE. Visual Studio Code; DELPHI para desenvolvimento de interfaces de usuário interativas desenvolvimento de telas gerenciamento de dados
+Mysql (Para gerenciamento do banco de dados)
 
-*JAVASCRIPT*
-
-IDE. Visual Studio Code; Javascript para desenvolvimento web e estruturação de telas interativas para o usuario
-
-*FIREBIRDY*
-
-IDE. EMS; usando para gerenciamento de banco de dados
-
-Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor de Banco de Dados, Engenheiro-Arquiteto de Software, Analista de Testes, gerente de suporte 
 ## 
 ## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
+Dispositivo mobile Android ou IOS<br>
+Requisitos do dispositivo<br>
+2 gb de memoria Ram<br>
+8gb de memoria Rom<br
+
 ## 
 
 ### Operação em Computadores:
