@@ -1,17 +1,29 @@
-# <p align="center">UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ</p>
-# 
-<p align="center"> ESCOLA POLITÉCNICA</p> <br> <p align ="center"> Título: "MedicAê"
+<div align="center">
+
+# MedicAê
+
+Roteiro para a especificação dos requesitos do sistema MedicAê.
 
 <br>
 <br>
+<br>
+<br>
 
-## EQUIPE
-- DESENVOLVEDOR: VITOR MATHEUS SQUINA
-- DESENVOLVEDOR: COLOQUE SEU NOME AQUI
-- DESENVOLVEDOR: COLOQUE SEU NOME AQUI
-- DESENVOLVEDOR: COLOQUE SEU NOME AQUI
+## Autores
 
-XAXIM 10/10/2023
+
+[@Luiz-Felipe-Trindade(desenvolvedor)](https://github.com/Luiz-Felipe-Trindade)
+
+[@Vitor-Squina(Desenvolvedor)](https://github.com/VitorSquina)
+
+[@Hatsune Miku(JuliaC261)(desenvolvedora)](https://github.com/JuliaC261)
+
+[@AmandaCMLFerrazz(desenvolvedora)](https://github.com/AmandaCMLFerraz)
+
+[@Youzan-LoL(Vinicius Trevizan)(desenvolvedor)](https://github.com/Youzan-LoL?tab=overview&from=2023-09-01&to=2023-09-30)
+
+
+</div>
 
 # 1. INTRODUÇÃO
 ## 1.1 Resumo do Projeto
