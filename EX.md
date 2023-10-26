@@ -98,7 +98,7 @@ Usuarios de todas as idades, desde adultos ou adolecentes que querem ter um cont
 A DEFINIR
 
 ## Hipóteses de trabalho
-Sistema operacional Windows ou Linuz<br>
+Sistema operacional Windows ou Linux<br>
 Ferramentas utilizadas:<br>
 Visual estudio code <br>
 Compilador de banco de dados generico<br>
@@ -121,47 +121,21 @@ As entradas serão resumidas pelos dados de do usuario sobre a ingestão ou não
 As saidas serão relatorio e planilhas contendo os horarios e dados informados pelo usuario;<br>
 ### Requisitos para interfaces gráficas de usuário
 Mockups e wireframes.
-Sugere-se, no caso de interfaces gráficas, a inclusão dos seguintes elementos:
-a. Um esboço do layout gráfico sugerido para a interface.
-b. Uma descrição dos relacionamentos com outras interfaces.
-c. Um diagrama de estados/atividades, caso necessário para melhor entender-se o
-comportamento requerido da interface.
-d. Uma lista dos campos de dados da interface.
-e. Uma lista dos comandos da interface.
-f. BPM.
-
+(a definir)
 ## Requisitos funcionais
 ### Diagramas de casos de uso
-Modelo UML de Casos de Uso.
-Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir
-ainda um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
-
+(a definir)
 ### Fluxos dos casos de uso
-Casos de Uso Expandidos e Diagramas de Atividades.
-a. Pré-condições para a realização do caso de uso.
-b. Fluxo principal do caso de uso (sucesso), descrito na forma de uma sequência de
-passos.
-c. Fluxos alternativos do caso de uso.
-d. Descrições mais formais, como diagramas de estado ou de atividade, se a
-complexidade do caso de uso exigir.
-e. Observações.
-
+(a definir)
 ## Requisitos não-funcionais
 ### Requisitos de desempenho
-Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios.
-Requisitos de desempenho devem ser especificados de forma quantitativa e mensurável.
+(a definir)
 
 ### Requisitos de dados persistentes
-Sistemas de gerenciamento de banco de dados e modelo de persistência.
-Descrevem-se aqui estruturas lógicas de dados persistentes, que mantém seu valor após a
-execução do programa e que sejam usadas pelo produto. Cada estrutura de dados pode ser,
-por exemplo, um arquivo convencional ou uma tabela em um banco de dados.
-Obs.: Incluir aqui o modelo de banco de dados.
+(a definir)
 
 ### Restrições ao desenho
-Restrições de projeto impostas por padrões externos, com influência da legislação, tipo
-legislação fiscal municipal, estadual e federal.
-
+(a definir)
 ### Atributos de Qualidade
 Indica os atributos de qualidade, seguindo as características e sub características
 recomendadas pela norma [ISO-9126](https://drive.google.com/open?id=14-
@@ -169,28 +143,20 @@ OfxrvT5pD4sblFt234r8NPBNwt2HmG) ou mais atual.
 
 ## Objetos/Classes
 ### Modelo Conceitual
-Ou Classes de Análise, ou Modelo de Domínio. São sinônimos para: Classes, Associações,
-nomes das associações, Multiplicidades e Atributos, mas sem métodos.
+(a definir)
 
 ### DSS – Diagramas de Sequência do Sistema
-Eventos e Operações de Casos de Uso, denotando as mensagens entre os objetos do domínio
-para atender ao Caso de Uso).
-
+(a definir)
 ### Contratos (das Operações do DSS)
 
 ### Classes de Implementação
 
-Ou comumente denominado genericamente de Diagrama de Classes, com: Classes,
-Associações, nomes das associações, Multiplicidades, Atributos e com Métodos. Atribuição de
-responsabilidades com GRASP (General Responsibility Assignment Software Patterns) que são
-um conjunto de princípios e diretrizes para atribuição de responsabilidades em projetos de
-software orientados a objetos.
+(a definir)
 
 # Análise de UCP
-As tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points -
-UCP.
+(a definir)
 
-### Anexos
+# Anexos
 
 ![Screenshot 2023-10-19 204909](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/fde3d248-ff50-4f71-8e34-e2b0b995b047)
 <br>
