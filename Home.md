@@ -125,6 +125,53 @@ Mockups e wireframes.
 ## Requisitos funcionais
 ### Diagramas de casos de uso
 ![image](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/cb23bd74-dbd3-49c7-88b8-21919bbdbec7)
+
+```
+@startuml
+!theme blueprint
+left to right direction
+
+
+actor Administrador as U
+actor Sistema as SI
+note left of U : Responsável/ Cuidador/ AutoGerenciador
+actor Usuário as B
+note right of B : Dependente/ Medicado/ Paciente
+rectangle "MedicAê App" {
+  U -- (Criar Conta)
+  U -- (Efetuar Login)
+  U -- (Aceitar Termos de Uso)
+  (Criar Conta) -- SI
+  (Efetuar Login) -- SI
+  (Aceitar Termos de Uso) -- SI
+  usecase (Gerenciar Próprio Tratamento) as GP
+  
+  GP -- (Cadastrar Notificações)
+  
+  
+  usecase (Gerenciar Tratamento do Dependente) as GTD
+  (Cadastrar Perfil do Dependente) .-> (Cadastrar Notificações) : include
+  U -- GP
+  U -- GTD
+  GTD -- (Cadastrar Perfil do Dependente)
+  
+  U -- (Acompanhar Ingestão de Medicamentos)
+
+
+
+  usecase (Receber Notificação) as RN
+  RN .> (Cadastrar Notificações) : include 
+  RN -- B
+  (Responder Notificação) .> RN : include
+  (Responder Notificação) -- B
+  
+
+  
+
+}
+@enduml
+
+```
    
 
 ### Fluxos dos casos de uso
