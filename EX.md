@@ -124,8 +124,8 @@ Mockups e wireframes.
 (a definir)
 ## Requisitos funcionais
 ### Diagramas de casos de uso
+![image](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/cb23bd74-dbd3-49c7-88b8-21919bbdbec7)
    
-![image](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/ecfd79ad-d2d8-4f03-9aa8-ae7b7f56bea8)
 
 ### Fluxos dos casos de uso
 (a definir)
