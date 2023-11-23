@@ -16,7 +16,7 @@ Roteiro para a especificação dos requesitos do sistema MedicAê.
 
 [@Vitor-Squina(Desenvolvedor)](https://github.com/VitorSquina)
 
-[@Hatsune Miku(JuliaC261)(desenvolvedora)](https://github.com/JuliaC261)
+[@J.C(JuliaC261)(desenvolvedora)](https://github.com/JuliaC261)
 
 [@AmandaCMLFerrazz(desenvolvedora)](https://github.com/AmandaCMLFerraz)
 
