@@ -192,7 +192,7 @@ OfxrvT5pD4sblFt234r8NPBNwt2HmG) ou mais atual.
 
 ## Objetos/Classes
 ### Modelo Conceitual
-![image](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/841b818b-7063-4604-b87a-56f78f5c5f70)
+![image](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/e49477f8-f099-4687-9dd1-95d907c47c35)
 
 
 ```
@@ -213,14 +213,14 @@ class Administrador {
 }
 
 class Sistema {
-  Cadastra dependente 
+  - dependente: String 
 
 }
 
 class Tratamento {
-  Cadastra horario 
-  Cadastra medicamentos
-  Cadastra notificações
+  - horario: DataTime
+  - medicamentos: String
+  - notificações: String
 }
 
 class Notificacao {
