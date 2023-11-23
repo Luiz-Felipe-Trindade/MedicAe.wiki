@@ -124,7 +124,7 @@ Mockups e wireframes.
 (a definir)
 ## Requisitos funcionais
 ### Diagramas de casos de uso
-![image](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/cb23bd74-dbd3-49c7-88b8-21919bbdbec7)
+![](https://github.com/Luiz-Felipe-Trindade/MedicAe/blob/main/ABEX.png?raw=true)
 
 ```
 @startuml
@@ -133,18 +133,22 @@ left to right direction
 
 
 actor Administrador as U
-actor Sistema as SI
+
 note left of U : Responsável/ Cuidador/ AutoGerenciador
 actor Usuário as B
 note right of B : Dependente/ Medicado/ Paciente
 rectangle "MedicAê App" {
-  U -- (Criar Conta)
-  U -- (Efetuar Login)
-  U -- (Aceitar Termos de Uso)
-  (Criar Conta) -- SI
-  (Efetuar Login) -- SI
-  (Aceitar Termos de Uso) -- SI
-  usecase (Gerenciar Próprio Tratamento) as GP
+   usecase (Criar Conta) as CC
+   usecase (Aceitar Termos De Uso) as AT
+   usecase (Efetuar Login) as EL
+
+   U -- EL
+   EL ..> CC : Extend
+   EL ..> AT : Include 
+ 
+  
+  
+    usecase (Gerenciar Próprio Tratamento) as GP
   
   GP -- (Cadastrar Notificações)
   
@@ -170,7 +174,6 @@ rectangle "MedicAê App" {
 
 }
 @enduml
-
 ```
    
 
