@@ -192,7 +192,54 @@ OfxrvT5pD4sblFt234r8NPBNwt2HmG) ou mais atual.
 
 ## Objetos/Classes
 ### Modelo Conceitual
-(a definir)
+![image](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/e4ae9655-04d2-4b4a-b7da-a545d8a06d99)
+
+```
+@startuml
+!theme blueprint
+class Dependente {
+
+}
+
+class Usuário {
+  - nome: String
+  - email: String
+  - senha: String
+}
+class Administrador {
+
+
+}
+
+class Sistema {
+  Cadastra dependente 
+  Cadastra horario 
+  Cadastra medicamentos
+}
+
+class Tratamento {
+  Cadastra Tratamento
+  Personalização de notificações
+}
+
+class Notificacao {
+  - mensagem: String
+  - dataHora: DateTime
+  - Resposta
+}
+
+
+
+Administrador --> Usuário
+Administrador "1.." -- "..1" Sistema : interage
+Administrador "1.." --> "1..*" Tratamento : gera
+Dependente --> Usuário
+Tratamento "1..*" --> "..1" Usuário : pertence
+Sistema -- Tratamento
+Tratamento "1.." -- "1..*" Notificacao : possui
+Usuário "1.." -- "1..*" Notificacao : possui
+@enduml
+```
 
 ### DSS – Diagramas de Sequência do Sistema
 (a definir)
