@@ -61,9 +61,6 @@ O usuário faz o download do aplicativo no seu dispositivo. O usuário cria uma 
   - 8 GB de memória ROM
   - MediaTek MT6739
 
-# 2. Definições e Siglas
-A definir...
-
 # 3. Perspectiva do Produto
 ## 3.1 Modos de Operação
 O MedicAê suporta múltiplos modos de operação, incluindo back-end, front-end, mobile e stand-alone.
@@ -94,20 +91,10 @@ Usuarios de todas as idades, desde adultos ou adolecentes que querem ter um cont
 
 *O UNICO CRITERIO DE USO SERIA O CONHECIMENTO MINIMO SOBRE CELULARES COMO SABER CLICAR EM UMA TELA
 *
-## Restrições
-A DEFINIR
 
 ## Hipóteses de trabalho
 Sistema operacional Windows ou Linux<br>
-Ferramentas utilizadas:<br>
-Visual estudio code <br>
-Compilador de banco de dados generico<br>
-Android Estudio<br>
-
-"Diferencial"<br>
-Linceça a programas de acesso remoto<br>
-ANYDESK<br>
-TEAM VIEWER<br>
+Ferramentas utilizadas: PlantUML, Google Drive, markdown<br>
 
 # Requisitos específicos
 
@@ -121,7 +108,7 @@ As entradas serão resumidas pelos dados de do usuario sobre a ingestão ou não
 As saidas serão relatorio e planilhas contendo os horarios e dados informados pelo usuario;<br>
 ### Requisitos para interfaces gráficas de usuário
 Mockups e wireframes.
-(a definir)
+
 ## Requisitos funcionais
 ### Diagramas de casos de uso
 ![](https://github.com/Luiz-Felipe-Trindade/MedicAe/blob/main/ABEX.png?raw=true)
