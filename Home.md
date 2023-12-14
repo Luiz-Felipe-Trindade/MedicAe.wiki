@@ -1,4 +1,4 @@
-<div align="center">
+'<div align="center">
 
 # MedicAê
 
@@ -254,7 +254,13 @@ Usuário "1.." -- "1..*" Notificacao : possui
 ![](https://github.com/Luiz-Felipe-Trindade/MedicAe/blob/main/2.png?raw=true)<br>
 ![](https://github.com/Luiz-Felipe-Trindade/MedicAe/blob/main/3.png?raw=true)<br>
 ![](https://github.com/Luiz-Felipe-Trindade/MedicAe/blob/main/4.png?raw=true)<br>
-![](https://github.com/Luiz-Felipe-Trindade/MedicAe/blob/main/5.png?raw=true)<br>
+![image](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/c4bf229c-7829-41b7-8c19-d4f1535d89f2)
+<br>
+![Captura de tela 2023-12-14 194223](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/ca77775b-cec0-498f-982b-d8dff4206e50)
+![Captura de tela 2023-12-14 193614](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/e60b74d2-f198-4dff-8fde-ae0c7e84a9c7)
+![Captura de tela 2023-12-14 193731](https://github.com/Luiz-Felipe-Trindade/MedicAe/assets/135871914/cc35d7a8-103e-4ffc-a4de-808423ace6e3)
+
+
 
 # Referências
 
