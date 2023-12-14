@@ -106,8 +106,7 @@ tela do aviso o mais simples e compacta possivel<br>
 As entradas serão resumidas pelos dados de do usuario sobre a ingestão ou não do medicamento<br>
 
 As saidas serão relatorio e planilhas contendo os horarios e dados informados pelo usuario;<br>
-### Requisitos para interfaces gráficas de usuário
-Mockups e wireframes.
+
 
 ## Requisitos funcionais
 ### Diagramas de casos de uso
