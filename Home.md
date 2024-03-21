@@ -20,7 +20,7 @@ Roteiro para a especificação dos requesitos do sistema MedicAê.
 
 [@AmandaCMLFerraz(desenvolvedora)](https://github.com/AmandaCMLFerraz)
 
-[@Youzan-LoL(Vinicius Trevizan)(desenvolvedor)](https://github.com/Youzan-LoL?tab=overview&from=2023-09-01&to=2023-09-30)
+[@arrosdose(desenvolvedor)](https://github.com/arrosdose)
 
 
 </div>
